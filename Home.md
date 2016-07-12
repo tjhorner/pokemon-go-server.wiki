@@ -1,1 +1,1 @@
-Welcome to the pokemon-go-server wiki!
+If you find something, make sure to put it in the [[Discoveries]] page.
