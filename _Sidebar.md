@@ -1,1 +1,2 @@
 - [[Setting up for Android (debugging)|Android Proxy Instructions]]
+- [[Setting up for iOS (debugging)|iOS Proxy Instructions]]
