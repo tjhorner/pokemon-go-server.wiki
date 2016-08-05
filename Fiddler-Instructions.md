@@ -1,3 +1,5 @@
+_See also: [[Android Proxy Instructions]], [[iOS Proxy Instructions]]_
+
 Go to Tools -> Telerik Fiddler Settings and set these options:
 
 ![image](https://cloud.githubusercontent.com/assets/2646487/17279460/f79b8fd4-5728-11e6-92c8-19a0bb7de8ee.png)
